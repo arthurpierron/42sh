@@ -1,5 +1,7 @@
 # 42sh - A Shell Project
 
+![Demo](docs/demo.gif)
+
 ## Description
 42sh est un shell développé dans le cadre du projet 42sh d'Epitech.  
 Inspiré de `tcsh`, il offre plusieurs fonctionnalités permettant d'exécuter des commandes, de gérer des variables d'environnement, de traiter des redirections, et plus encore.  
